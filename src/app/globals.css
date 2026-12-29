@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+/* System fonts only, so the app needs no network. */
+@theme {
+  --font-sans: system-ui, 'Segoe UI', 'Leelawadee UI', Thonburi, 'Noto Sans Thai', sans-serif;
+  --font-mono: ui-monospace, Consolas, Menlo, 'Leelawadee UI', Thonburi, 'Noto Sans Thai', monospace;
+}
